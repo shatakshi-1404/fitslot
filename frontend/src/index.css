@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf8f4;
+  --color-navy: #101c3d;
+  --color-electric: #2557e6;
+}
+
+body {
+  @apply bg-cream text-navy antialiased;
+}
